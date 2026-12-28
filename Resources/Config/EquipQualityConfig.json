@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 1,
+    "Quality": "普通",
+    "MainMult": 1,
+    "SubAffixMin": 0,
+    "SubAffixMax": 0,
+    "HasSpecial": false
+  },
+  {
+    "Id": 2,
+    "Quality": "精良",
+    "MainMult": 1.12,
+    "SubAffixMin": 1,
+    "SubAffixMax": 1,
+    "HasSpecial": false
+  },
+  {
+    "Id": 3,
+    "Quality": "稀有",
+    "MainMult": 1.25,
+    "SubAffixMin": 1,
+    "SubAffixMax": 2,
+    "HasSpecial": false
+  },
+  {
+    "Id": 4,
+    "Quality": "史诗",
+    "MainMult": 1.4,
+    "SubAffixMin": 2,
+    "SubAffixMax": 2,
+    "HasSpecial": false
+  },
+  {
+    "Id": 5,
+    "Quality": "传说",
+    "MainMult": 1.6,
+    "SubAffixMin": 2,
+    "SubAffixMax": 2,
+    "HasSpecial": true
+  }
+]

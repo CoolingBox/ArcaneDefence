@@ -1,0 +1,72 @@
+[
+  {
+    "Id": 1,
+    "Spawns": "SSA",
+    "Interval": 1.4,
+    "Hp": 36,
+    "Speed": 52
+  },
+  {
+    "Id": 2,
+    "Spawns": "SSAR",
+    "Interval": 1.3,
+    "Hp": 46,
+    "Speed": 55
+  },
+  {
+    "Id": 3,
+    "Spawns": "SAMRP",
+    "Interval": 1.15,
+    "Hp": 58,
+    "Speed": 58
+  },
+  {
+    "Id": 4,
+    "Spawns": "GSSMOA",
+    "Interval": 1,
+    "Hp": 72,
+    "Speed": 60
+  },
+  {
+    "Id": 5,
+    "Spawns": "GSKOSH",
+    "Interval": 0.88,
+    "Hp": 100,
+    "Speed": 62
+  },
+  {
+    "Id": 6,
+    "Spawns": "ZSGYSSA",
+    "Interval": 0.82,
+    "Hp": 126,
+    "Speed": 64
+  },
+  {
+    "Id": 7,
+    "Spawns": "SKDSKSS",
+    "Interval": 0.78,
+    "Hp": 152,
+    "Speed": 66
+  },
+  {
+    "Id": 8,
+    "Spawns": "GSYDGSS",
+    "Interval": 0.73,
+    "Hp": 180,
+    "Speed": 68
+  },
+  {
+    "Id": 9,
+    "Spawns": "GSJKSSGSA",
+    "Interval": 0.68,
+    "Hp": 212,
+    "Speed": 70
+  },
+  {
+    "Id": 10,
+    "Spawns": "SGZSBOSS",
+    "Interval": 0.62,
+    "Hp": 250,
+    "Speed": 72
+  }
+]

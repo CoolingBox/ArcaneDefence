@@ -1,0 +1,1152 @@
+{
+ "frames": [
+  {
+   "filename": "killren_main_flaten 0.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 1.aseprite",
+   "frame": {
+    "x": 212,
+    "y": 2,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 2.aseprite",
+   "frame": {
+    "x": 422,
+    "y": 2,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 3.aseprite",
+   "frame": {
+    "x": 632,
+    "y": 2,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 4.aseprite",
+   "frame": {
+    "x": 842,
+    "y": 2,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 5.aseprite",
+   "frame": {
+    "x": 1052,
+    "y": 2,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 6.aseprite",
+   "frame": {
+    "x": 1262,
+    "y": 2,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 7.aseprite",
+   "frame": {
+    "x": 1472,
+    "y": 2,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 8.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 212,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 9.aseprite",
+   "frame": {
+    "x": 212,
+    "y": 212,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 10.aseprite",
+   "frame": {
+    "x": 422,
+    "y": 212,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 11.aseprite",
+   "frame": {
+    "x": 632,
+    "y": 212,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 12.aseprite",
+   "frame": {
+    "x": 842,
+    "y": 212,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 13.aseprite",
+   "frame": {
+    "x": 1052,
+    "y": 212,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 14.aseprite",
+   "frame": {
+    "x": 1262,
+    "y": 212,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 15.aseprite",
+   "frame": {
+    "x": 1472,
+    "y": 212,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 16.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 422,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 17.aseprite",
+   "frame": {
+    "x": 212,
+    "y": 422,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 18.aseprite",
+   "frame": {
+    "x": 422,
+    "y": 422,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 19.aseprite",
+   "frame": {
+    "x": 632,
+    "y": 422,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 20.aseprite",
+   "frame": {
+    "x": 842,
+    "y": 422,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 21.aseprite",
+   "frame": {
+    "x": 1052,
+    "y": 422,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 22.aseprite",
+   "frame": {
+    "x": 1262,
+    "y": 422,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 23.aseprite",
+   "frame": {
+    "x": 1472,
+    "y": 422,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 24.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 632,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 25.aseprite",
+   "frame": {
+    "x": 212,
+    "y": 632,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 26.aseprite",
+   "frame": {
+    "x": 422,
+    "y": 632,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 27.aseprite",
+   "frame": {
+    "x": 632,
+    "y": 632,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 28.aseprite",
+   "frame": {
+    "x": 842,
+    "y": 632,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 29.aseprite",
+   "frame": {
+    "x": 1052,
+    "y": 632,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 30.aseprite",
+   "frame": {
+    "x": 1262,
+    "y": 632,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 31.aseprite",
+   "frame": {
+    "x": 1472,
+    "y": 632,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 32.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 842,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 33.aseprite",
+   "frame": {
+    "x": 212,
+    "y": 842,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 34.aseprite",
+   "frame": {
+    "x": 422,
+    "y": 842,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 35.aseprite",
+   "frame": {
+    "x": 632,
+    "y": 842,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 36.aseprite",
+   "frame": {
+    "x": 842,
+    "y": 842,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 37.aseprite",
+   "frame": {
+    "x": 1052,
+    "y": 842,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 38.aseprite",
+   "frame": {
+    "x": 1262,
+    "y": 842,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 39.aseprite",
+   "frame": {
+    "x": 1472,
+    "y": 842,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 40.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 1052,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 41.aseprite",
+   "frame": {
+    "x": 212,
+    "y": 1052,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 42.aseprite",
+   "frame": {
+    "x": 422,
+    "y": 1052,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 43.aseprite",
+   "frame": {
+    "x": 632,
+    "y": 1052,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 44.aseprite",
+   "frame": {
+    "x": 842,
+    "y": 1052,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 45.aseprite",
+   "frame": {
+    "x": 1052,
+    "y": 1052,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 46.aseprite",
+   "frame": {
+    "x": 1262,
+    "y": 1052,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 47.aseprite",
+   "frame": {
+    "x": 1472,
+    "y": 1052,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 48.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 1262,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  },
+  {
+   "filename": "killren_main_flaten 49.aseprite",
+   "frame": {
+    "x": 212,
+    "y": 1262,
+    "w": 208,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 208,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 208,
+    "h": 208
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.15.5-x64",
+  "image": "killren.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1682,
+   "h": 1472
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "idle",
+    "from": 0,
+    "to": 1,
+    "direction": "forward",
+    "color": "#6acd5bff"
+   },
+   {
+    "name": "walk",
+    "from": 2,
+    "to": 11,
+    "direction": "forward",
+    "color": "#57b9f2ff"
+   },
+   {
+    "name": "_jump",
+    "from": 12,
+    "to": 21,
+    "direction": "forward",
+    "color": "#d186dfff"
+   },
+   {
+    "name": "_atk",
+    "from": 22,
+    "to": 33,
+    "direction": "forward",
+    "color": "#ff86a6ff"
+   },
+   {
+    "name": "_skill",
+    "from": 34,
+    "to": 49,
+    "direction": "forward",
+    "color": "#57b9f2ff"
+   }
+  ]
+ }
+}

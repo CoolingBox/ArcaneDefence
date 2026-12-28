@@ -1,0 +1,544 @@
+[
+  {
+    "Id": 1,
+    "WaveType": "Normal",
+    "BudgetEhp": 400,
+    "UnitHp": 100,
+    "SpawnCount": 4,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_green"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 2,
+    "WaveType": "Normal",
+    "BudgetEhp": 440,
+    "UnitHp": 108,
+    "SpawnCount": 4,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_green"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 3,
+    "WaveType": "Normal",
+    "BudgetEhp": 484,
+    "UnitHp": 116,
+    "SpawnCount": 4,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_yellow",
+      "slime_green"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 4,
+    "WaveType": "Normal",
+    "BudgetEhp": 532,
+    "UnitHp": 124,
+    "SpawnCount": 4,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_green",
+      "slime_blue"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 5,
+    "WaveType": "Elite",
+    "BudgetEhp": 586,
+    "UnitHp": 134,
+    "SpawnCount": 1,
+    "EliteKey": "death_slime",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_green",
+      "slime_blue"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 6,
+    "WaveType": "Normal",
+    "BudgetEhp": 644,
+    "UnitHp": 144,
+    "SpawnCount": 4,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_yellow",
+      "skeleton"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 7,
+    "WaveType": "Normal",
+    "BudgetEhp": 709,
+    "UnitHp": 154,
+    "SpawnCount": 5,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_purple",
+      "slime_green"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 8,
+    "WaveType": "Normal",
+    "BudgetEhp": 779,
+    "UnitHp": 166,
+    "SpawnCount": 5,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_blue",
+      "skeleton",
+      "slime_purple"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 9,
+    "WaveType": "Normal",
+    "BudgetEhp": 857,
+    "UnitHp": 178,
+    "SpawnCount": 5,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "goblin_spear",
+      "slime_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 10,
+    "WaveType": "Boss",
+    "BudgetEhp": 943,
+    "UnitHp": 192,
+    "SpawnCount": 2,
+    "EliteKey": "None",
+    "BossKey": "wretchbjorn",
+    "MonsterPool": [
+      "skeleton",
+      "slime_green"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 11,
+    "WaveType": "Normal",
+    "BudgetEhp": 1037,
+    "UnitHp": 206,
+    "SpawnCount": 5,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "mushroom_red",
+      "slime_green"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 12,
+    "WaveType": "Normal",
+    "BudgetEhp": 1141,
+    "UnitHp": 222,
+    "SpawnCount": 5,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "goblin_spear"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 13,
+    "WaveType": "Normal",
+    "BudgetEhp": 1255,
+    "UnitHp": 238,
+    "SpawnCount": 5,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "mushroom_yellow",
+      "skeleton"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 14,
+    "WaveType": "Normal",
+    "BudgetEhp": 1381,
+    "UnitHp": 256,
+    "SpawnCount": 5,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_purple",
+      "mushroom_red",
+      "goblin_spear"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 15,
+    "WaveType": "Elite",
+    "BudgetEhp": 1519,
+    "UnitHp": 275,
+    "SpawnCount": 2,
+    "EliteKey": "void_ghost",
+    "BossKey": "None",
+    "MonsterPool": [
+      "skeleton",
+      "goblin_spear",
+      "zombie_viking"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 16,
+    "WaveType": "Normal",
+    "BudgetEhp": 1671,
+    "UnitHp": 296,
+    "SpawnCount": 6,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_yellow",
+      "mushroom_yellow",
+      "skeleton"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 17,
+    "WaveType": "Normal",
+    "BudgetEhp": 1838,
+    "UnitHp": 318,
+    "SpawnCount": 6,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "slime_blue",
+      "mushroom_red"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 18,
+    "WaveType": "Normal",
+    "BudgetEhp": 2022,
+    "UnitHp": 342,
+    "SpawnCount": 6,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "goblin_spear",
+      "slime_purple",
+      "mushroom_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 19,
+    "WaveType": "Normal",
+    "BudgetEhp": 2224,
+    "UnitHp": 368,
+    "SpawnCount": 6,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "mushroom_red",
+      "skeleton",
+      "slime_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 20,
+    "WaveType": "Boss",
+    "BudgetEhp": 2446,
+    "UnitHp": 395,
+    "SpawnCount": 3,
+    "EliteKey": "None",
+    "BossKey": "wretchbjorn",
+    "MonsterPool": [
+      "slime_blue",
+      "zombie_viking"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 21,
+    "WaveType": "Normal",
+    "BudgetEhp": 2691,
+    "UnitHp": 425,
+    "SpawnCount": 6,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "goblin_spear",
+      "mushroom_yellow",
+      "skeleton"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 22,
+    "WaveType": "Normal",
+    "BudgetEhp": 2960,
+    "UnitHp": 457,
+    "SpawnCount": 6,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "slime_purple",
+      "mushroom_red",
+      "slime_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 23,
+    "WaveType": "Normal",
+    "BudgetEhp": 3256,
+    "UnitHp": 491,
+    "SpawnCount": 7,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_blue",
+      "goblin_spear",
+      "mushroom_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 24,
+    "WaveType": "Normal",
+    "BudgetEhp": 3582,
+    "UnitHp": 528,
+    "SpawnCount": 7,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "skeleton",
+      "mushroom_red",
+      "goblin_spear"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 25,
+    "WaveType": "Elite",
+    "BudgetEhp": 3940,
+    "UnitHp": 567,
+    "SpawnCount": 3,
+    "EliteKey": "heavy_knight",
+    "BossKey": "None",
+    "MonsterPool": [
+      "goblin_spear",
+      "mushroom_yellow",
+      "slime_purple"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 26,
+    "WaveType": "Normal",
+    "BudgetEhp": 4334,
+    "UnitHp": 610,
+    "SpawnCount": 7,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "mushroom_red",
+      "skeleton",
+      "slime_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 27,
+    "WaveType": "Normal",
+    "BudgetEhp": 4767,
+    "UnitHp": 656,
+    "SpawnCount": 7,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_blue",
+      "mushroom_yellow",
+      "goblin_spear",
+      "slime_purple"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 28,
+    "WaveType": "Normal",
+    "BudgetEhp": 5244,
+    "UnitHp": 705,
+    "SpawnCount": 7,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "mushroom_red",
+      "slime_yellow",
+      "goblin_spear"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 29,
+    "WaveType": "Normal",
+    "BudgetEhp": 5768,
+    "UnitHp": 758,
+    "SpawnCount": 8,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "skeleton",
+      "slime_purple",
+      "mushroom_yellow",
+      "zombie_viking"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 30,
+    "WaveType": "Boss",
+    "BudgetEhp": 6345,
+    "UnitHp": 814,
+    "SpawnCount": 4,
+    "EliteKey": "None",
+    "BossKey": "wretchbjorn",
+    "MonsterPool": [
+      "zombie_viking",
+      "goblin_spear"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 31,
+    "WaveType": "Normal",
+    "BudgetEhp": 6980,
+    "UnitHp": 875,
+    "SpawnCount": 8,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "mushroom_red",
+      "mushroom_yellow",
+      "slime_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 32,
+    "WaveType": "Normal",
+    "BudgetEhp": 7678,
+    "UnitHp": 941,
+    "SpawnCount": 8,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "goblin_spear",
+      "skeleton",
+      "slime_purple",
+      "mushroom_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 33,
+    "WaveType": "Normal",
+    "BudgetEhp": 8446,
+    "UnitHp": 1012,
+    "SpawnCount": 8,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "slime_blue",
+      "mushroom_red",
+      "goblin_spear"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 34,
+    "WaveType": "Normal",
+    "BudgetEhp": 9290,
+    "UnitHp": 1088,
+    "SpawnCount": 9,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "mushroom_yellow",
+      "slime_purple",
+      "slime_yellow",
+      "skeleton"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 35,
+    "WaveType": "Elite",
+    "BudgetEhp": 10219,
+    "UnitHp": 1169,
+    "SpawnCount": 7,
+    "EliteKey": "diabunny",
+    "BossKey": "None",
+    "MonsterPool": [
+      "zombie_viking",
+      "goblin_spear",
+      "mushroom_yellow"
+    ],
+    "SpawnInterval": 1.5
+  },
+  {
+    "Id": 36,
+    "WaveType": "Normal",
+    "BudgetEhp": 11241,
+    "UnitHp": 1257,
+    "SpawnCount": 9,
+    "EliteKey": "None",
+    "BossKey": "None",
+    "MonsterPool": [
+      "slime_green",
+      "slime_blue",
+      "slime_purple",
+      "slime_yellow",
+      "mushroom_red",
+      "mushroom_yellow",
+      "skeleton",
+      "goblin_spear",
+      "zombie_viking"
+    ],
+    "SpawnInterval": 1.5
+  }
+]

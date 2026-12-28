@@ -1,0 +1,200 @@
+[
+  {
+    "Id": 1,
+    "Key": "main_weapon",
+    "Kind": "MainWeapon",
+    "Name": "攻击",
+    "Desc": "攻击伤害 +X%",
+    "BaseValue": 4,
+    "PerIlvl": 0.35,
+    "Weight": 0,
+    "Sign": 1
+  },
+  {
+    "Id": 2,
+    "Key": "main_helm",
+    "Kind": "MainHelm",
+    "Name": "射程",
+    "Desc": "攻击距离 +X%",
+    "BaseValue": 4,
+    "PerIlvl": 0.3,
+    "Weight": 0,
+    "Sign": 1
+  },
+  {
+    "Id": 3,
+    "Key": "main_armor",
+    "Kind": "MainArmor",
+    "Name": "护甲",
+    "Desc": "固定减伤 +X",
+    "BaseValue": 0.8,
+    "PerIlvl": 0.08,
+    "Weight": 0,
+    "Sign": 1
+  },
+  {
+    "Id": 4,
+    "Key": "main_boots",
+    "Kind": "MainBoots",
+    "Name": "重生",
+    "Desc": "重生时间 -X%",
+    "BaseValue": 4,
+    "PerIlvl": 0.3,
+    "Weight": 0,
+    "Sign": -1
+  },
+  {
+    "Id": 5,
+    "Key": "main_trinket",
+    "Kind": "MainTrinket",
+    "Name": "攻速",
+    "Desc": "攻击速度 +X%",
+    "BaseValue": 3.5,
+    "PerIlvl": 0.3,
+    "Weight": 0,
+    "Sign": 1
+  },
+  {
+    "Id": 6,
+    "Key": "main_emblem",
+    "Kind": "MainEmblem",
+    "Name": "精英克星",
+    "Desc": "对精英与 Boss 伤害 +X%",
+    "BaseValue": 4,
+    "PerIlvl": 0.35,
+    "Weight": 0,
+    "Sign": 1
+  },
+  {
+    "Id": 7,
+    "Key": "sub_atk",
+    "Kind": "Sub",
+    "Name": "攻击",
+    "Desc": "攻击伤害 +X%",
+    "BaseValue": 2,
+    "PerIlvl": 0.08,
+    "Weight": 10,
+    "Sign": 1
+  },
+  {
+    "Id": 8,
+    "Key": "sub_hp",
+    "Kind": "Sub",
+    "Name": "生命",
+    "Desc": "最大生命 +X%",
+    "BaseValue": 2.8,
+    "PerIlvl": 0.09,
+    "Weight": 10,
+    "Sign": 1
+  },
+  {
+    "Id": 9,
+    "Key": "sub_aspd",
+    "Kind": "Sub",
+    "Name": "攻速",
+    "Desc": "攻击速度 +X%",
+    "BaseValue": 2,
+    "PerIlvl": 0.06,
+    "Weight": 9,
+    "Sign": 1
+  },
+  {
+    "Id": 10,
+    "Key": "sub_range",
+    "Kind": "Sub",
+    "Name": "射程",
+    "Desc": "攻击距离 +X%",
+    "BaseValue": 2.4,
+    "PerIlvl": 0.08,
+    "Weight": 8,
+    "Sign": 1
+  },
+  {
+    "Id": 11,
+    "Key": "sub_weight",
+    "Kind": "Sub",
+    "Name": "重量",
+    "Desc": "重量 +X%（更难被击退）",
+    "BaseValue": 4.5,
+    "PerIlvl": 0.15,
+    "Weight": 7,
+    "Sign": 1
+  },
+  {
+    "Id": 12,
+    "Key": "sub_elite",
+    "Kind": "Sub",
+    "Name": "精英克星",
+    "Desc": "对精英与 Boss 伤害 +X%",
+    "BaseValue": 3.8,
+    "PerIlvl": 0.1,
+    "Weight": 7,
+    "Sign": 1
+  },
+  {
+    "Id": 13,
+    "Key": "sub_cd",
+    "Kind": "Sub",
+    "Name": "陨星冷却",
+    "Desc": "陨星冷却 -X%",
+    "BaseValue": 2.4,
+    "PerIlvl": 0.06,
+    "Weight": 7,
+    "Sign": -1
+  },
+  {
+    "Id": 14,
+    "Key": "sub_respawn",
+    "Kind": "Sub",
+    "Name": "重生",
+    "Desc": "重生时间 -X%",
+    "BaseValue": 2.4,
+    "PerIlvl": 0.06,
+    "Weight": 7,
+    "Sign": -1
+  },
+  {
+    "Id": 15,
+    "Key": "sub_armor",
+    "Kind": "Sub",
+    "Name": "护甲",
+    "Desc": "固定减伤 +X",
+    "BaseValue": 0.3,
+    "PerIlvl": 0.04,
+    "Weight": 5,
+    "Sign": 1
+  },
+  {
+    "Id": 16,
+    "Key": "sub_crit",
+    "Kind": "Sub",
+    "Name": "暴击率",
+    "Desc": "暴击概率 +X%",
+    "BaseValue": 1.6,
+    "PerIlvl": 0.06,
+    "Weight": 6,
+    "Sign": 1
+  },
+  {
+    "Id": 17,
+    "Key": "sub_critdmg",
+    "Kind": "Sub",
+    "Name": "暴击伤害",
+    "Desc": "暴击伤害 +X%（基础暴伤 150%）",
+    "BaseValue": 6,
+    "PerIlvl": 0.25,
+    "Weight": 6,
+    "Sign": 1
+  },
+  {
+    "Id": 18,
+    "Key": "sub_skill",
+    "Kind": "Sub",
+    "Name": "技能增幅",
+    "Desc": "技能伤害 +X%（炎爆 / 陨星 / 回响等技能结算的伤害）",
+    "BaseValue": 2.4,
+    "PerIlvl": 0.1,
+    "Weight": 6,
+    "Sign": 1
+  }
+]

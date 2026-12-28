@@ -1,0 +1,12 @@
+[
+  {
+    "Id": 1,
+    "UnlockWave": 4,
+    "CandidateCount": 3
+  },
+  {
+    "Id": 2,
+    "UnlockWave": 8,
+    "CandidateCount": 3
+  }
+]

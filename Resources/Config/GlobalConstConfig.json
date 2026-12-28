@@ -1,0 +1,206 @@
+[
+  {
+    "Id": 1,
+    "Key": "DefConstantK",
+    "Value": 50,
+    "Desc": "护甲常数K：减伤=DEF/(DEF+K)"
+  },
+  {
+    "Id": 2,
+    "Key": "DefenseReductionCap",
+    "Value": 0.75,
+    "Desc": "减伤率上限"
+  },
+  {
+    "Id": 3,
+    "Key": "ArcaneArmorFactor",
+    "Value": 0.5,
+    "Desc": "奥术伤害计算减伤时护甲折算系数"
+  },
+  {
+    "Id": 4,
+    "Key": "UptimeDefault",
+    "Value": 0.85,
+    "Desc": "远程普攻有效开火率基准"
+  },
+  {
+    "Id": 5,
+    "Key": "MobHpGrowth",
+    "Value": 1.075,
+    "Desc": "普通怪单体气血每波成长"
+  },
+  {
+    "Id": 6,
+    "Key": "WaveBudgetBase",
+    "Value": 400,
+    "Desc": "第1波波次总有效血预算"
+  },
+  {
+    "Id": 7,
+    "Key": "WaveBudgetGrowth",
+    "Value": 1.1,
+    "Desc": "波次预算每波成长"
+  },
+  {
+    "Id": 8,
+    "Key": "EliteBudgetMult",
+    "Value": 1.15,
+    "Desc": "精英波预算倍率"
+  },
+  {
+    "Id": 9,
+    "Key": "BossAddsBudgetRatio",
+    "Value": 0.5,
+    "Desc": "Boss波随从预算占普通波比例"
+  },
+  {
+    "Id": 10,
+    "Key": "MaxWaves",
+    "Value": 36,
+    "Desc": "单局波数上限"
+  },
+  {
+    "Id": 11,
+    "Key": "EliteWaveInterval",
+    "Value": 5,
+    "Desc": "精英波间隔"
+  },
+  {
+    "Id": 12,
+    "Key": "BossWaveInterval",
+    "Value": 10,
+    "Desc": "Boss波间隔"
+  },
+  {
+    "Id": 13,
+    "Key": "HeroMaxLevel",
+    "Value": 15,
+    "Desc": "局内英雄等级上限"
+  },
+  {
+    "Id": 14,
+    "Key": "CriticalDamageDefault",
+    "Value": 1.5,
+    "Desc": "默认暴击倍率"
+  },
+  {
+    "Id": 15,
+    "Key": "CoreDurability",
+    "Value": 10,
+    "Desc": "奥术核心耐久"
+  },
+  {
+    "Id": 16,
+    "Key": "LeakNormalPenalty",
+    "Value": 1,
+    "Desc": "漏普通怪扣耐久"
+  },
+  {
+    "Id": 17,
+    "Key": "LeakElitePenalty",
+    "Value": 2,
+    "Desc": "漏精英怪扣耐久"
+  },
+  {
+    "Id": 18,
+    "Key": "LeakBossPenalty",
+    "Value": 5,
+    "Desc": "漏Boss扣耐久"
+  },
+  {
+    "Id": 19,
+    "Key": "RepositionCooldown",
+    "Value": 5,
+    "Desc": "战斗中换位冷却(秒)"
+  },
+  {
+    "Id": 20,
+    "Key": "XpBase",
+    "Value": 80,
+    "Desc": "升级经验基数"
+  },
+  {
+    "Id": 21,
+    "Key": "XpExponent",
+    "Value": 1.35,
+    "Desc": "升级经验指数"
+  },
+  {
+    "Id": 22,
+    "Key": "XpKillHpRatio",
+    "Value": 0.5,
+    "Desc": "击杀经验=怪物气血×此系数"
+  },
+  {
+    "Id": 23,
+    "Key": "XpKillerShare",
+    "Value": 0.7,
+    "Desc": "击杀者经验占比(其余在场平分)"
+  },
+  {
+    "Id": 24,
+    "Key": "GlobalTalentWaveDiv",
+    "Value": 3,
+    "Desc": "全局天赋点=floor(波数/该值)"
+  },
+  {
+    "Id": 25,
+    "Key": "GlobalTalentWaveMin",
+    "Value": 3,
+    "Desc": "全局天赋点保底起始波"
+  },
+  {
+    "Id": 26,
+    "Key": "GlobalTalentPointCap",
+    "Value": 12,
+    "Desc": "全局天赋单局点数上限"
+  },
+  {
+    "Id": 27,
+    "Key": "HeroTalentLevelDiv",
+    "Value": 2,
+    "Desc": "英雄天赋点=floor(等级/该值)"
+  },
+  {
+    "Id": 28,
+    "Key": "HeroTalentPointCap",
+    "Value": 7,
+    "Desc": "英雄天赋单局点数上限"
+  },
+  {
+    "Id": 29,
+    "Key": "NormalWaveDropRate",
+    "Value": 0.2,
+    "Desc": "普通波装备掉落率"
+  },
+  {
+    "Id": 30,
+    "Key": "WarehouseSlots",
+    "Value": 60,
+    "Desc": "装备仓库格数"
+  },
+  {
+    "Id": 31,
+    "Key": "MaxHeroesInRun",
+    "Value": 3,
+    "Desc": "局内上阵人数上限"
+  },
+  {
+    "Id": 32,
+    "Key": "EquipMainStatBase",
+    "Value": 6,
+    "Desc": "装备主词条基础百分点"
+  },
+  {
+    "Id": 33,
+    "Key": "EquipMainStatPerIlvl",
+    "Value": 0.5,
+    "Desc": "每点物品等级增加百分点"
+  },
+  {
+    "Id": 34,
+    "Key": "RelicDropRateNormal",
+    "Value": 0.04,
+    "Desc": "普通波遗物掉落率"
+  }
+]

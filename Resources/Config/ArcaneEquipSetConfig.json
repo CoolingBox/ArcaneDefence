@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "Key": "astral",
+    "Name": "星界套",
+    "Slots": "0|4|5",
+    "Bonus2Key": "sub_atk",
+    "Bonus2Value": 8,
+    "Bonus3Key": "sub_cd",
+    "Bonus3Value": 12
+  },
+  {
+    "Id": 2,
+    "Key": "bulwark",
+    "Name": "铁壁套",
+    "Slots": "1|2|3",
+    "Bonus2Key": "sub_hp",
+    "Bonus2Value": 10,
+    "Bonus3Key": "sub_weight",
+    "Bonus3Value": 25
+  },
+  {
+    "Id": 3,
+    "Key": "ranger",
+    "Name": "猎风套",
+    "Slots": "0|1|3",
+    "Bonus2Key": "sub_range",
+    "Bonus2Value": 10,
+    "Bonus3Key": "sub_aspd",
+    "Bonus3Value": 10
+  }
+]

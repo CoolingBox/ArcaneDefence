@@ -1,0 +1,41 @@
+[
+  {
+    "Id": 1,
+    "Source": "Normal",
+    "Chance": 0.3,
+    "MinQuality": "普通",
+    "Count": 1,
+    "SetChance": 0.2,
+    "WCommon": 60,
+    "WUncommon": 30,
+    "WRare": 10,
+    "WEpic": 0,
+    "WLegend": 0
+  },
+  {
+    "Id": 2,
+    "Source": "Elite",
+    "Chance": 1,
+    "MinQuality": "精良",
+    "Count": 2,
+    "SetChance": 0.35,
+    "WCommon": 0,
+    "WUncommon": 50,
+    "WRare": 40,
+    "WEpic": 10,
+    "WLegend": 0
+  },
+  {
+    "Id": 3,
+    "Source": "Boss",
+    "Chance": 1,
+    "MinQuality": "稀有",
+    "Count": 3,
+    "SetChance": 0.5,
+    "WCommon": 0,
+    "WUncommon": 0,
+    "WRare": 50,
+    "WEpic": 40,
+    "WLegend": 10
+  }
+]

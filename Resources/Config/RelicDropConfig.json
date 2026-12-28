@@ -1,0 +1,35 @@
+[
+  {
+    "Id": 1,
+    "Source": "Normal",
+    "Guaranteed": false,
+    "ChoiceCount": 1,
+    "WCommon": 60,
+    "WUncommon": 30,
+    "WRare": 10,
+    "WEpic": 0,
+    "WLegend": 0
+  },
+  {
+    "Id": 2,
+    "Source": "Elite",
+    "Guaranteed": true,
+    "ChoiceCount": 3,
+    "WCommon": 25,
+    "WUncommon": 45,
+    "WRare": 25,
+    "WEpic": 5,
+    "WLegend": 0
+  },
+  {
+    "Id": 3,
+    "Source": "Boss",
+    "Guaranteed": true,
+    "ChoiceCount": 3,
+    "WCommon": 0,
+    "WUncommon": 15,
+    "WRare": 45,
+    "WEpic": 30,
+    "WLegend": 10
+  }
+]

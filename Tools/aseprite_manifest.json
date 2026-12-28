@@ -1,0 +1,204 @@
+{
+  "aseprite": "D:/Program Files/Aseprite/aseprite.exe",
+  "note": "source 指向 D:/Res/Characters 下的 .aseprite 主文件（带全部动画标签）。改完源文件后重跑 aseprite_export.py，再跑 build_spriteframes.gd。",
+  "default_columns": 8,
+  "characters": [
+    {
+      "id": "ethereal_wizard",
+      "name": "灰须法师",
+      "kind": "hero",
+      "role": "首发 · 后排奥术",
+      "source": "etherealwizard/etherealwizard_main_flaten.aseprite"
+    },
+    {
+      "id": "thorkell",
+      "name": "盾卫索克尔",
+      "kind": "hero",
+      "role": "前排 · 坦克",
+      "source": "thorkell(small update)/thorkell_main_flaten.aseprite"
+    },
+    {
+      "id": "remi",
+      "name": "游侠蕾米",
+      "kind": "hero",
+      "role": "后排 · 物理射手",
+      "source": "remi_main_flaten/remi_main_flaten.aseprite"
+    },
+    {
+      "id": "holy_berserker_knight",
+      "name": "圣斧骑士",
+      "kind": "hero",
+      "role": "前排 · 重击/盾甲",
+      "source": "holy_berserker_knight/holy_berserker_knight_main_flaten.aseprite"
+    },
+    {
+      "id": "aura",
+      "name": "狂斧卫奥拉",
+      "kind": "hero",
+      "role": "前排 · 范围斩击",
+      "source": "aura(Updating Soon)/aura_main_flaten.aseprite"
+    },
+    {
+      "id": "rin",
+      "name": "剑舞者凛",
+      "kind": "hero",
+      "role": "近战 · 高速连击",
+      "source": "rin(big Update)/rin_main_flaten.aseprite"
+    },
+    {
+      "id": "zara",
+      "name": "长弓游侠扎拉",
+      "kind": "hero",
+      "role": "后排 · 多向箭雨",
+      "source": "zara/zara_main_flaten.aseprite"
+    },
+    {
+      "id": "winter_queen",
+      "name": "冰霜女王",
+      "kind": "hero",
+      "role": "后排 · 控场冰法",
+      "source": "winter_queen/winter_queen_main_flaten.aseprite"
+    },
+    {
+      "id": "drami",
+      "name": "龙舞者德拉米",
+      "kind": "hero",
+      "role": "近战 · 剑气连舞",
+      "source": "drami/drami_main_flaten.aseprite"
+    },
+    {
+      "id": "killren",
+      "name": "蓝闪魔女基尔兰",
+      "kind": "hero",
+      "role": "后排 · 雷电爆发",
+      "source": "killren(Updating Soon)/killren_main_flaten.aseprite"
+    },
+    {
+      "id": "muriel",
+      "name": "圣职缪丽尔",
+      "kind": "hero",
+      "role": "后排 · 治疗/增益",
+      "all_layers": true,
+      "source": "Muriel(updated)/muriel_main_flatten.aseprite"
+    },
+    {
+      "id": "rem",
+      "name": "魔剑士雷姆",
+      "kind": "hero",
+      "role": "前排 · 近战爆发",
+      "source": "Rem(NewDemonSwordWarrior)/rem_main_flatten.aseprite"
+    },
+    {
+      "id": "slime_green",
+      "name": "绿史莱姆",
+      "kind": "monster",
+      "role": "普通 · 近战",
+      "source": "colored_slimes/green_slime/green_slime_main_flatten.aseprite"
+    },
+    {
+      "id": "slime_blue",
+      "name": "蓝史莱姆",
+      "kind": "monster",
+      "role": "普通 · 近战",
+      "source": "colored_slimes/light_blue_slime/light_blue_slime_main_flatten.aseprite"
+    },
+    {
+      "id": "slime_purple",
+      "name": "紫史莱姆",
+      "kind": "monster",
+      "role": "普通 · 分裂",
+      "source": "colored_slimes/purple_slime/purple_slime_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/purple_slime_main_flaten.aseprite"
+    },
+    {
+      "id": "slime_yellow",
+      "name": "黄史莱姆",
+      "kind": "monster",
+      "role": "普通 · 快速",
+      "source": "colored_slimes/yellow_slime/yellow_slime_main_flatten.aseprite",
+      "source_override": "Tools/aseprite_overrides/yellow_slime_main_flatten.aseprite"
+    },
+    {
+      "id": "mushroom_red",
+      "name": "红蘑菇",
+      "kind": "monster",
+      "role": "普通 · 伏击",
+      "source": "colored_mushrooms/red_mushroom_main_flaten/red_mushroom_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/red_mushroom_main_flaten.aseprite"
+    },
+    {
+      "id": "mushroom_yellow",
+      "name": "黄红蘑菇",
+      "kind": "monster",
+      "role": "普通 · 伏击",
+      "source": "colored_mushrooms/red_yellow_mushroom_main_flatten/red_yellow_mushroom_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/red_yellow_mushroom_main_flaten.aseprite"
+    },
+    {
+      "id": "skeleton",
+      "name": "幽灵骷髅",
+      "kind": "monster",
+      "role": "普通 · 近战",
+      "source": "ghost_skeleton/ghost_skeleton_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/ghost_skeleton_main_flaten.aseprite"
+    },
+    {
+      "id": "goblin_spear",
+      "name": "矛哥布林",
+      "kind": "monster",
+      "role": "普通 · 长矛兵",
+      "source": "spearGoblin/spearGoblin_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/spearGoblin_main_flaten.aseprite"
+    },
+    {
+      "id": "zombie_viking",
+      "name": "维京僵尸",
+      "kind": "monster",
+      "role": "普通 · 重击",
+      "source": "viking_zombie/viking_zombie_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/viking_zombie_main_flaten.aseprite"
+    },
+    {
+      "id": "death_slime",
+      "name": "死亡史莱姆",
+      "kind": "monster",
+      "role": "精英 · 吞噬",
+      "source": "deathslime/deathslime_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/deathslime_main_flaten.aseprite"
+    },
+    {
+      "id": "void_ghost",
+      "name": "虚空幽灵",
+      "kind": "monster",
+      "role": "精英 · 恐惧",
+      "source": "voidghost(Updating Soon)/voidghost_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/voidghost_main_flaten.aseprite"
+    },
+    {
+      "id": "heavy_knight",
+      "name": "重甲骑士",
+      "kind": "monster",
+      "role": "精英 · 蓄力冲锋",
+      "source": "heavy_knight/heavy_knight_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/heavy_knight_main_flaten.aseprite"
+    },
+    {
+      "id": "diabunny",
+      "name": "恶魔兔",
+      "kind": "monster",
+      "role": "精英 · 弹跳",
+      "display_scale": 0.5,
+      "source": "diabunny(Updating Soon)/diabunny_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/diabunny_main_flaten.aseprite"
+    },
+    {
+      "id": "wretchbjorn",
+      "name": "雷特比约恩",
+      "kind": "monster",
+      "role": "Boss · 小首领",
+      "display_scale": 0.5,
+      "source": "Wretchbjorn(miniboss)/wretchbjorn_main_flaten.aseprite",
+      "source_override": "Tools/aseprite_overrides/wretchbjorn_main_flaten.aseprite"
+    }
+  ]
+}

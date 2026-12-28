@@ -1,0 +1,173 @@
+{
+  "note": "角色本体包围盒（主图集 idle 帧画布像素，左上原点，右下开区间）：只算角色本身（头/身/手/腿，含帽子头发披风），剔除武器（杖/斧/剑/弓/镰刀/盾/箭袋/十字架）、特效与地面影子；身高校准（build_hero_visual.gd）按这份盒子的 body_h 归一。由 Tools/measure_hero_body.py 量测/汇总。",
+  "boxes": {
+    "ethereal_wizard": {
+      "x0": 49,
+      "y0": 50,
+      "x1": 63,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 14,
+      "body_h": 14,
+      "method": "layers+align",
+      "detail": "runedStaff（法杖）、particules（粒子）、outline（含法杖轮廓，会把杖算回身体）；对齐 offset=(37,48) 到图集 idle 帧 0（IoU 0.98）"
+    },
+    "thorkell": {
+      "x0": 45,
+      "y0": 41,
+      "x1": 70,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 25,
+      "body_h": 23,
+      "method": "layers+align",
+      "detail": "axe（斧）、shield（盾）；对齐 offset=(32,32) 到图集 idle 帧 0（IoU 0.93）"
+    },
+    "remi": {
+      "x0": 49,
+      "y0": 49,
+      "x1": 63,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 14,
+      "body_h": 15,
+      "method": "manual-flattened-idle",
+      "detail": "兜帽顶 y=49 到靴底 y=63；不含脚下影子（y≥64）与兜帽上软粒子"
+    },
+    "rin": {
+      "x0": 50,
+      "y0": 42,
+      "x1": 64,
+      "y1": 63,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 14,
+      "body_h": 21,
+      "method": "layers+align",
+      "detail": "sword（剑）；对齐 offset=(37,31) 到图集 idle 帧 1（IoU 0.94）"
+    },
+    "holy_berserker_knight": {
+      "x0": 49,
+      "y0": 43,
+      "x1": 68,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 19,
+      "body_h": 21,
+      "method": "layers+align",
+      "detail": "axe（双刃战斧）；对齐 offset=(23,16) 到图集 idle 帧 0（IoU 0.92）"
+    },
+    "winter_queen": {
+      "x0": 64,
+      "y0": 42,
+      "x1": 77,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 13,
+      "body_h": 22,
+      "method": "layers+align",
+      "detail": "无（idle 帧不带武器）；对齐 offset=(46,32) 到图集 idle 帧 0（IoU 1.00）"
+    },
+    "zara": {
+      "x0": 45,
+      "y0": 46,
+      "x1": 66,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 21,
+      "body_h": 18,
+      "method": "layers+align",
+      "detail": "bow / front_bow（长弓）、quiver（箭袋）；对齐 offset=(31,32) 到图集 idle 帧 0（IoU 1.00）"
+    },
+    "rem": {
+      "x0": 46,
+      "y0": 39,
+      "x1": 66,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 20,
+      "body_h": 25,
+      "method": "main-layered",
+      "detail": "sword / front_sword（双剑）、effects / front_effects（特效）；取 idle 帧 0..3"
+    },
+    "aura": {
+      "x0": 54,
+      "y0": 39,
+      "x1": 73,
+      "y1": 79,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 19,
+      "body_h": 40,
+      "method": "manual-flattened-idle",
+      "detail": "头盔顶 y=39 到靴底 y=78；右侧巨斧斧刃(x≥73)与斧杆上端不算；保留绿发/肩甲"
+    },
+    "drami": {
+      "x0": 46,
+      "y0": 49,
+      "x1": 66,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 20,
+      "body_h": 15,
+      "method": "manual-flattened-idle",
+      "detail": "发顶 y=49 到脚底 y=63；左侧巨剑(x≤46)不算，右侧龙尾（红）保留——属角色本体"
+    },
+    "killren": {
+      "x0": 144,
+      "y0": 97,
+      "x1": 164,
+      "y1": 128,
+      "canvas": [
+        208,
+        208
+      ],
+      "body_w": 20,
+      "body_h": 31,
+      "method": "manual-flattened-idle",
+      "detail": "发顶 y=97 到靴底 y=127；左侧镰刀(x≤143)与镰杆不算；208 画布，身体明显偏右"
+    },
+    "muriel": {
+      "x0": 50,
+      "y0": 44,
+      "x1": 63,
+      "y1": 64,
+      "canvas": [
+        112,
+        112
+      ],
+      "body_w": 13,
+      "body_h": 20,
+      "method": "main-layered",
+      "detail": "cross（十字架）、effects / ground_effects / back_effects（特效）；取 idle 帧 1..3"
+    }
+  }
+}

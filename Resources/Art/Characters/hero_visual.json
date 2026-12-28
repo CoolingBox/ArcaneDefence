@@ -1,0 +1,282 @@
+{
+  "target_body_px": 28.0,
+  "note": "display_scale 乘到 AnimatedSprite2D.scale（centered=true 时）；foot_offset_y / center_offset_x 是脚底与身体水平中心相对画布中心的偏移（已乘缩放）：节点 y = 地面y - foot_offset_y，节点 x = 目标中心x - center_offset_x（FlipH 朝右时取加号）。放大显示时两个偏移与 scale 一起乘额外倍数。身体高度按 Tools/hero_body_boxes.json（只算角色本体，剔除武器/特效/影子）。",
+  "heroes": {
+    "aura": {
+      "display_scale": 0.7,
+      "body_px": 40,
+      "body_w_px": 19,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 16.1,
+      "body_top_offset_y": -11.9,
+      "center_offset_x": 5.3,
+      "body_bbox": [
+        54,
+        39,
+        73,
+        79
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        1
+      ]
+    },
+    "drami": {
+      "display_scale": 1.867,
+      "body_px": 15,
+      "body_w_px": 20,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 14.9,
+      "body_top_offset_y": -13.1,
+      "center_offset_x": 0.0,
+      "body_bbox": [
+        46,
+        49,
+        66,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        3
+      ]
+    },
+    "ethereal_wizard": {
+      "display_scale": 2.0,
+      "body_px": 14,
+      "body_w_px": 14,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 16.0,
+      "body_top_offset_y": -12.0,
+      "center_offset_x": 0.0,
+      "body_bbox": [
+        49,
+        50,
+        63,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        3
+      ]
+    },
+    "holy_berserker_knight": {
+      "display_scale": 1.333,
+      "body_px": 21,
+      "body_w_px": 19,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 10.7,
+      "body_top_offset_y": -17.3,
+      "center_offset_x": 3.3,
+      "body_bbox": [
+        49,
+        43,
+        68,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        3
+      ]
+    },
+    "killren": {
+      "display_scale": 0.903,
+      "body_px": 31,
+      "body_w_px": 20,
+      "canvas": [
+        208,
+        208
+      ],
+      "foot_offset_y": 21.7,
+      "body_top_offset_y": -6.3,
+      "center_offset_x": 45.1,
+      "body_bbox": [
+        144,
+        97,
+        164,
+        128
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        1
+      ]
+    },
+    "muriel": {
+      "display_scale": 1.4,
+      "body_px": 20,
+      "body_w_px": 13,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 11.2,
+      "body_top_offset_y": -16.8,
+      "center_offset_x": 0.7,
+      "body_bbox": [
+        50,
+        44,
+        63,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        1,
+        3
+      ]
+    },
+    "rem": {
+      "display_scale": 1.12,
+      "body_px": 25,
+      "body_w_px": 20,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 9.0,
+      "body_top_offset_y": -19.0,
+      "center_offset_x": 0.0,
+      "body_bbox": [
+        46,
+        39,
+        66,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        3
+      ]
+    },
+    "remi": {
+      "display_scale": 1.867,
+      "body_px": 15,
+      "body_w_px": 14,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 14.9,
+      "body_top_offset_y": -13.1,
+      "center_offset_x": 0.0,
+      "body_bbox": [
+        49,
+        49,
+        63,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        3
+      ]
+    },
+    "rin": {
+      "display_scale": 1.333,
+      "body_px": 21,
+      "body_w_px": 14,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 9.3,
+      "body_top_offset_y": -18.7,
+      "center_offset_x": 1.3,
+      "body_bbox": [
+        50,
+        42,
+        64,
+        63
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        1,
+        3
+      ]
+    },
+    "thorkell": {
+      "display_scale": 1.217,
+      "body_px": 23,
+      "body_w_px": 25,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 9.7,
+      "body_top_offset_y": -18.3,
+      "center_offset_x": 1.8,
+      "body_bbox": [
+        45,
+        41,
+        70,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        1,
+        3
+      ]
+    },
+    "winter_queen": {
+      "display_scale": 1.273,
+      "body_px": 22,
+      "body_w_px": 13,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 10.2,
+      "body_top_offset_y": -17.8,
+      "center_offset_x": 18.5,
+      "body_bbox": [
+        64,
+        42,
+        77,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        3
+      ]
+    },
+    "zara": {
+      "display_scale": 1.556,
+      "body_px": 18,
+      "body_w_px": 21,
+      "canvas": [
+        112,
+        112
+      ],
+      "foot_offset_y": 12.4,
+      "body_top_offset_y": -15.6,
+      "center_offset_x": -0.8,
+      "body_bbox": [
+        45,
+        46,
+        66,
+        64
+      ],
+      "idle_tag": "idle",
+      "idle_frames": [
+        0,
+        3
+      ]
+    }
+  }
+}

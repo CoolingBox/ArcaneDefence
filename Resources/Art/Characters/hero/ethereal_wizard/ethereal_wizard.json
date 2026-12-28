@@ -1,0 +1,2383 @@
+{
+ "frames": [
+  {
+   "filename": "etherealwizard_main_flaten 0.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 1.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 2,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 2.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 2,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 3.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 2,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 4.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 2,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 5.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 2,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 6.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 2,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 7.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 2,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 8.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 116,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 9.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 116,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 10.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 116,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 11.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 116,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 12.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 116,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 13.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 116,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 14.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 116,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 15.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 116,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 16.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 230,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 17.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 230,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 18.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 230,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 19.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 230,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 20.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 230,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 21.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 230,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 22.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 230,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 23.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 230,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 24.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 344,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 25.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 344,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 26.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 344,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 27.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 344,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 28.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 344,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 29.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 344,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 30.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 344,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 31.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 344,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 32.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 458,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 33.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 458,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 34.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 458,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 35.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 458,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 36.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 458,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 37.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 458,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 38.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 458,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 39.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 458,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 40.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 572,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 41.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 572,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 42.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 572,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 43.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 572,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 44.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 572,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 45.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 572,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 50
+  },
+  {
+   "filename": "etherealwizard_main_flaten 46.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 572,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 47.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 572,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 48.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 686,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 49.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 686,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 50.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 686,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 51.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 686,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 52.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 686,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 53.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 686,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 54.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 686,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 55.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 686,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 56.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 800,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 57.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 800,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 58.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 800,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 59.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 800,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 60.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 800,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 61.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 800,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 62.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 800,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 63.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 800,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 64.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 914,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 65.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 914,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 66.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 914,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 67.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 914,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 68.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 914,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 69.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 914,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 70.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 914,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 71.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 914,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 72.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 1028,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 73.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 1028,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 150
+  },
+  {
+   "filename": "etherealwizard_main_flaten 74.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 1028,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 100
+  },
+  {
+   "filename": "etherealwizard_main_flaten 75.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 1028,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 76.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 1028,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 77.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 1028,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 78.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 1028,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 79.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 1028,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 80.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 1142,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 81.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 1142,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 82.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 1142,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 83.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 1142,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 400
+  },
+  {
+   "filename": "etherealwizard_main_flaten 84.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 1142,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 85.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 1142,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 86.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 1142,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 87.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 1142,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 88.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 1256,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 89.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 1256,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 90.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 1256,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 91.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 1256,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 92.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 1256,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 93.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 1256,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 94.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 1256,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 95.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 1256,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 96.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 1370,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 97.aseprite",
+   "frame": {
+    "x": 116,
+    "y": 1370,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 98.aseprite",
+   "frame": {
+    "x": 230,
+    "y": 1370,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 99.aseprite",
+   "frame": {
+    "x": 344,
+    "y": 1370,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 100.aseprite",
+   "frame": {
+    "x": 458,
+    "y": 1370,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 101.aseprite",
+   "frame": {
+    "x": 572,
+    "y": 1370,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 102.aseprite",
+   "frame": {
+    "x": 686,
+    "y": 1370,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 103.aseprite",
+   "frame": {
+    "x": 800,
+    "y": 1370,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 75
+  },
+  {
+   "filename": "etherealwizard_main_flaten 104.aseprite",
+   "frame": {
+    "x": 2,
+    "y": 1484,
+    "w": 112,
+    "h": 112
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 112
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 112
+   },
+   "duration": 300
+  }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.15.5-x64",
+  "image": "ethereal_wizard.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 914,
+   "h": 1598
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "idle",
+    "from": 0,
+    "to": 3,
+    "direction": "forward",
+    "color": "#fe5bb9ff"
+   },
+   {
+    "name": "walk",
+    "from": 4,
+    "to": 11,
+    "direction": "forward",
+    "color": "#fe5b59ff"
+   },
+   {
+    "name": "_atk",
+    "from": 12,
+    "to": 29,
+    "direction": "forward",
+    "color": "#f7a547ff"
+   },
+   {
+    "name": "_atk2",
+    "from": 30,
+    "to": 46,
+    "direction": "forward",
+    "color": "#6acd5bff"
+   },
+   {
+    "name": "_skill",
+    "from": 47,
+    "to": 71,
+    "direction": "forward",
+    "color": "#57b9f2ff"
+   },
+   {
+    "name": "_hurt",
+    "from": 72,
+    "to": 74,
+    "direction": "forward",
+    "color": "#fe5b59ff"
+   },
+   {
+    "name": "_death",
+    "from": 75,
+    "to": 83,
+    "direction": "forward",
+    "color": "#d186dfff"
+   },
+   {
+    "name": "_death2",
+    "from": 84,
+    "to": 104,
+    "direction": "forward",
+    "color": "#d186dfff"
+   }
+  ]
+ }
+}

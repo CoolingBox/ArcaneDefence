@@ -1,0 +1,587 @@
+[
+  {
+    "Id": 1,
+    "RelicKey": "apprentice_notes",
+    "Name": "学徒手记",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "经验获取 +5%"
+  },
+  {
+    "Id": 2,
+    "RelicKey": "whetstone",
+    "Name": "磨刀石",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "全体攻击 +5%"
+  },
+  {
+    "Id": 3,
+    "RelicKey": "cloth_bracer",
+    "Name": "厚布护腕",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "全体气血 +6%"
+  },
+  {
+    "Id": 4,
+    "RelicKey": "iron_plate_shard",
+    "Name": "铁片护甲",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "全体护甲 +5"
+  },
+  {
+    "Id": 5,
+    "RelicKey": "blood_tack",
+    "Name": "汲血铜钉",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "击杀回复 3 气血"
+  },
+  {
+    "Id": 6,
+    "RelicKey": "haste_feather",
+    "Name": "疾风羽",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "攻击速度 +4%"
+  },
+  {
+    "Id": 7,
+    "RelicKey": "falcon_eye",
+    "Name": "猎鹰之眼",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "射程 +6%"
+  },
+  {
+    "Id": 8,
+    "RelicKey": "lucky_die",
+    "Name": "幸运骰",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "暴击率 +4%"
+  },
+  {
+    "Id": 9,
+    "RelicKey": "broken_blade",
+    "Name": "断刃残片",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "暴击倍率 +0.15"
+  },
+  {
+    "Id": 10,
+    "RelicKey": "fire_crystal",
+    "Name": "火焰结晶",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "火焰伤害 +8%"
+  },
+  {
+    "Id": 11,
+    "RelicKey": "ice_splinter",
+    "Name": "冰晶碎片",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "冰霜伤害 +8%"
+  },
+  {
+    "Id": 12,
+    "RelicKey": "thunder_stone",
+    "Name": "雷石",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "雷电伤害 +8%"
+  },
+  {
+    "Id": 13,
+    "RelicKey": "mythril_filing",
+    "Name": "秘银屑",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "奥术伤害 +8%"
+  },
+  {
+    "Id": 14,
+    "RelicKey": "holy_relic_chip",
+    "Name": "圣徽残片",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "圣光伤害 +8%"
+  },
+  {
+    "Id": 15,
+    "RelicKey": "whet_sigil",
+    "Name": "磨砺徽记",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 5,
+    "Desc": "物理伤害 +8%"
+  },
+  {
+    "Id": 16,
+    "RelicKey": "hunter_badge",
+    "Name": "猎手徽记",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "对精英伤害 +8%"
+  },
+  {
+    "Id": 17,
+    "RelicKey": "shield_wedge",
+    "Name": "破盾楔",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "目标有效护甲 -10%"
+  },
+  {
+    "Id": 18,
+    "RelicKey": "medkit",
+    "Name": "急救药囊",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "治疗量 +10%"
+  },
+  {
+    "Id": 19,
+    "RelicKey": "old_tower_brick",
+    "Name": "旧塔砖",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "每波开始获得 3% 气血护盾"
+  },
+  {
+    "Id": 20,
+    "RelicKey": "treasure_compass",
+    "Name": "探宝罗盘",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "装备掉率 +5 百分点"
+  },
+  {
+    "Id": 21,
+    "RelicKey": "lucky_coin",
+    "Name": "幸运币",
+    "Rarity": "Common",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "遗物掉落率 +2 百分点"
+  },
+  {
+    "Id": 22,
+    "RelicKey": "forged_anvil",
+    "Name": "粗炼铁砧",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "全体攻击 +8%"
+  },
+  {
+    "Id": 23,
+    "RelicKey": "watcher_cloak",
+    "Name": "守夜人斗篷",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "全体气血 +10%"
+  },
+  {
+    "Id": 24,
+    "RelicKey": "oak_shield_core",
+    "Name": "硬木盾芯",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "全体护甲 +10"
+  },
+  {
+    "Id": 25,
+    "RelicKey": "blood_amulet",
+    "Name": "嗜血护符",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "击杀回复 6 气血"
+  },
+  {
+    "Id": 26,
+    "RelicKey": "hummingbird_plume",
+    "Name": "蜂鸟羽饰",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "攻击速度 +8%"
+  },
+  {
+    "Id": 27,
+    "RelicKey": "star_gazer_lens",
+    "Name": "观星镜",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "射程 +10%"
+  },
+  {
+    "Id": 28,
+    "RelicKey": "hunter_ruler",
+    "Name": "猎人标尺",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "暴击率 +6 百分点"
+  },
+  {
+    "Id": 29,
+    "RelicKey": "scatter_rune",
+    "Name": "霰弹符",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "多目标副目标伤害 +20 百分点"
+  },
+  {
+    "Id": 30,
+    "RelicKey": "frost_stone",
+    "Name": "寒霜石",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "减速幅度 +8 百分点"
+  },
+  {
+    "Id": 31,
+    "RelicKey": "chain_shackle",
+    "Name": "锁链镣铐",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "控制时长 +25%"
+  },
+  {
+    "Id": 32,
+    "RelicKey": "kings_edict",
+    "Name": "国王敕令",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "对 Boss 伤害 +15%"
+  },
+  {
+    "Id": 33,
+    "RelicKey": "lore_scroll",
+    "Name": "知识卷轴",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "经验获取 +10%"
+  },
+  {
+    "Id": 34,
+    "RelicKey": "molten_heart",
+    "Name": "熔火之心",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "火焰伤害 +15%"
+  },
+  {
+    "Id": 35,
+    "RelicKey": "lodestone",
+    "Name": "磁石",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "装备掉率 +10 百分点"
+  },
+  {
+    "Id": 36,
+    "RelicKey": "spare_array",
+    "Name": "备用法阵",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 3,
+    "Desc": "技能伤害 +12%"
+  },
+  {
+    "Id": 37,
+    "RelicKey": "thorns_ring",
+    "Name": "荆棘环",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "击杀溢出伤害 30% 转给下一目标"
+  },
+  {
+    "Id": 38,
+    "RelicKey": "gargoyle_charm",
+    "Name": "石像鬼护符",
+    "Rarity": "Uncommon",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "英雄受到伤害 -8%"
+  },
+  {
+    "Id": 39,
+    "RelicKey": "berserker_brand",
+    "Name": "狂战纹章",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "气血低于 50% 时攻击 +30%"
+  },
+  {
+    "Id": 40,
+    "RelicKey": "soul_lamp",
+    "Name": "汲魂灯",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "每击杀 1 怪本局攻击 +1.5%, 上限 30 层"
+  },
+  {
+    "Id": 41,
+    "RelicKey": "war_banner",
+    "Name": "战旗残卷",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "每通过 1 波攻击 +2%, 上限 20 层"
+  },
+  {
+    "Id": 42,
+    "RelicKey": "glass_cannon",
+    "Name": "玻璃大炮",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "攻击 +30%, 气血上限 -25%"
+  },
+  {
+    "Id": 43,
+    "RelicKey": "hourglass",
+    "Name": "时空沙漏",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "三选一重掷 +1 次/局"
+  },
+  {
+    "Id": 44,
+    "RelicKey": "star_slate",
+    "Name": "观星者石板",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "招募候选 +1 人"
+  },
+  {
+    "Id": 45,
+    "RelicKey": "frozen_crown",
+    "Name": "寒冰王冠",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "减速幅度 +12 百分点, 控制时长 +30%"
+  },
+  {
+    "Id": 46,
+    "RelicKey": "arcane_prism",
+    "Name": "奥术棱镜",
+    "Rarity": "Rare",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "奥术伤害 +25%"
+  },
+  {
+    "Id": 47,
+    "RelicKey": "storm_jar",
+    "Name": "雷云罐",
+    "Rarity": "Rare",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "雷电伤害 +25%"
+  },
+  {
+    "Id": 48,
+    "RelicKey": "flame_salve",
+    "Name": "烈焰油膏",
+    "Rarity": "Rare",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "火焰伤害 +25%"
+  },
+  {
+    "Id": 49,
+    "RelicKey": "holy_candle",
+    "Name": "圣烛",
+    "Rarity": "Rare",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "圣光伤害 +25%"
+  },
+  {
+    "Id": 50,
+    "RelicKey": "frost_heart",
+    "Name": "霜之心",
+    "Rarity": "Rare",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "冰霜伤害 +25%"
+  },
+  {
+    "Id": 51,
+    "RelicKey": "armor_breaker",
+    "Name": "破甲重锤",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "目标有效护甲 -25%"
+  },
+  {
+    "Id": 52,
+    "RelicKey": "bounty_contract",
+    "Name": "赏金契约",
+    "Rarity": "Rare",
+    "Stackable": true,
+    "MaxStack": 2,
+    "Desc": "对 Boss 伤害 +25%"
+  },
+  {
+    "Id": 53,
+    "RelicKey": "greedy_cup",
+    "Name": "贪婪之杯",
+    "Rarity": "Rare",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "遗物掉落 +10 百分点, 装备掉率 +15 百分点, 英雄受到伤害 +8%"
+  },
+  {
+    "Id": 54,
+    "RelicKey": "undying_embers",
+    "Name": "不灭余烬",
+    "Rarity": "Epic",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "每名英雄每局首次阵亡复活并回复 50% 气血"
+  },
+  {
+    "Id": 55,
+    "RelicKey": "ember_pyre_core",
+    "Name": "余烬之核",
+    "Rarity": "Epic",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "核心耐久上限 +3, 每局前 2 次漏怪不扣耐久"
+  },
+  {
+    "Id": 56,
+    "RelicKey": "philosopher_stone",
+    "Name": "贤者之石",
+    "Rarity": "Epic",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "技能伤害 +25%, 暴击倍率 +0.30"
+  },
+  {
+    "Id": 57,
+    "RelicKey": "dragon_scale",
+    "Name": "巨龙鳞片",
+    "Rarity": "Epic",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "气血 +20%, 英雄受到伤害 -10%"
+  },
+  {
+    "Id": 58,
+    "RelicKey": "blood_rage_armor",
+    "Name": "血怒之铠",
+    "Rarity": "Epic",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "气血低于 40% 时攻击 +50%"
+  },
+  {
+    "Id": 59,
+    "RelicKey": "endless_goblet",
+    "Name": "无尽酒杯",
+    "Rarity": "Epic",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "每击杀 1 怪本局攻击 +2%, 上限 40 层"
+  },
+  {
+    "Id": 60,
+    "RelicKey": "void_pact",
+    "Name": "虚空契约",
+    "Rarity": "Epic",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "攻击 +45%, 气血上限 -35%"
+  },
+  {
+    "Id": 61,
+    "RelicKey": "time_corridor",
+    "Name": "时空回廊",
+    "Rarity": "Epic",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "三选一重掷 +2 次/局"
+  },
+  {
+    "Id": 62,
+    "RelicKey": "heart_of_arcane",
+    "Name": "奥术之心",
+    "Rarity": "Legendary",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "全元素伤害 +30%, 技能伤害 +20%"
+  },
+  {
+    "Id": 63,
+    "RelicKey": "star_cloak",
+    "Name": "群星斗篷",
+    "Rarity": "Legendary",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "每波开始获得 15% 气血护盾, 每波结束回复已损气血 10%"
+  },
+  {
+    "Id": 64,
+    "RelicKey": "fate_shuttle",
+    "Name": "命运织梭",
+    "Rarity": "Legendary",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "重掷 +1/局, 招募候选 +1, 遗物掉落 +5 百分点"
+  },
+  {
+    "Id": 65,
+    "RelicKey": "dragon_slayer",
+    "Name": "屠龙者",
+    "Rarity": "Legendary",
+    "Stackable": false,
+    "MaxStack": 1,
+    "Desc": "对 Boss 伤害 +50%, 对精英伤害 +25%"
+  }
+]

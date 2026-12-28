@@ -1,0 +1,106 @@
+[
+  {
+    "Id": 1,
+    "Key": "relic_prism",
+    "Name": "余烬棱镜",
+    "Category": "遗物",
+    "Desc": "英雄造成的伤害 +20%",
+    "Price": 6
+  },
+  {
+    "Id": 2,
+    "Key": "relic_hourglass",
+    "Name": "疾风沙漏",
+    "Category": "遗物",
+    "Desc": "英雄的攻击速度 +15%",
+    "Price": 6
+  },
+  {
+    "Id": 3,
+    "Key": "relic_thorn",
+    "Name": "荆棘徽记",
+    "Category": "遗物",
+    "Desc": "英雄受到的伤害 -15%",
+    "Price": 6
+  },
+  {
+    "Id": 4,
+    "Key": "relic_crystal",
+    "Name": "丰饶水晶",
+    "Category": "遗物",
+    "Desc": "之后每次击杀额外 +1 余烬",
+    "Price": 5
+  },
+  {
+    "Id": 5,
+    "Key": "potion_strength",
+    "Name": "力量药剂",
+    "Category": "增强英雄",
+    "Desc": "英雄造成的伤害 +15%",
+    "Price": 4
+  },
+  {
+    "Id": 6,
+    "Key": "potion_life",
+    "Name": "生命药剂",
+    "Category": "增强英雄",
+    "Desc": "英雄最大生命 +15，并回复 15 点",
+    "Price": 4
+  },
+  {
+    "Id": 7,
+    "Key": "scroll_swift",
+    "Name": "迅捷卷轴",
+    "Category": "增强英雄",
+    "Desc": "英雄的攻击速度 +10%",
+    "Price": 4
+  },
+  {
+    "Id": 8,
+    "Key": "spring_rebirth",
+    "Name": "复苏之泉",
+    "Category": "增强英雄",
+    "Desc": "英雄阵亡后的重生时间 -5 秒",
+    "Price": 5
+  },
+  {
+    "Id": 9,
+    "Key": "core_fortify",
+    "Name": "核心加固",
+    "Category": "加强基地",
+    "Desc": "核心耐久上限 +2，并回复 2 点",
+    "Price": 6
+  },
+  {
+    "Id": 10,
+    "Key": "core_repair",
+    "Name": "核心修补",
+    "Category": "加强基地",
+    "Desc": "核心回复 3 点耐久",
+    "Price": 4
+  },
+  {
+    "Id": 11,
+    "Key": "heal_potion",
+    "Name": "治疗药水",
+    "Category": "回复",
+    "Desc": "立即回复英雄 40 点生命",
+    "Price": 3
+  },
+  {
+    "Id": 12,
+    "Key": "heal_bandage",
+    "Name": "急救绷带",
+    "Category": "回复",
+    "Desc": "立即回复英雄 15 点生命",
+    "Price": 2
+  },
+  {
+    "Id": 13,
+    "Key": "curse_bloodpact",
+    "Name": "血契秘石",
+    "Category": "诅咒遗物",
+    "Desc": "上阵上限 +1，立刻三选一招募；诅咒：全体英雄最大生命 -25%、伤害 -10%",
+    "Price": 12
+  }
+]

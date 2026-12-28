@@ -1,0 +1,4 @@
+[gd_scene format=3]
+
+[node name="HeroGalleryPanel" type="Control"]
+uid://hero_gallery_panel_01

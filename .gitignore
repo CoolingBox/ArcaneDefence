@@ -1,0 +1,38 @@
+# ============================================================
+# 《奥术防线》 Godot 4.7 + C# (.NET 8)  .gitignore
+# 原则：源码 / 场景 / 配置表(Resources/Config/*.json) / 生成的 C# 配置类 / *.uid 一律入库；
+#       引擎缓存、编译产物、IDE 配置、临时脚本不入库（与 RebirthHero 同约定）。
+# ============================================================
+
+# ---------- Godot 4 自动生成的缓存与导入产物 ----------
+.godot/
+
+# ---------- 导出 ----------
+export_presets.cfg
+export.cfg
+*.translation
+/android/
+/build/
+/dist/
+
+# ---------- .NET / C# 构建产物 ----------
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+.mono/
+data_*/
+mono_crash.*.json
+
+# ---------- IDE ----------
+.idea/
+
+# ---------- 操作系统 ----------
+.DS_Store
+Thumbs.db
+
+# ---------- 本地临时 ----------
+.tmp/
+_lp.json

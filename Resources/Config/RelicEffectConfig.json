@@ -1,0 +1,626 @@
+[
+  {
+    "Id": 1,
+    "RelicId": 1,
+    "EffectType": "XpGainPct",
+    "ParamA": 0.05,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 2,
+    "RelicId": 2,
+    "EffectType": "AtkPct",
+    "ParamA": 0.05,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 3,
+    "RelicId": 3,
+    "EffectType": "HpPct",
+    "ParamA": 0.06,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 4,
+    "RelicId": 4,
+    "EffectType": "ArmorAdd",
+    "ParamA": 5,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 5,
+    "RelicId": 5,
+    "EffectType": "KillHealFlat",
+    "ParamA": 3,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 6,
+    "RelicId": 6,
+    "EffectType": "AtkSpeedPct",
+    "ParamA": 0.04,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 7,
+    "RelicId": 7,
+    "EffectType": "RangePct",
+    "ParamA": 0.06,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 8,
+    "RelicId": 8,
+    "EffectType": "CritRateAdd",
+    "ParamA": 0.04,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 9,
+    "RelicId": 9,
+    "EffectType": "CritDmgAdd",
+    "ParamA": 0.15,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 10,
+    "RelicId": 10,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "Fire"
+  },
+  {
+    "Id": 11,
+    "RelicId": 11,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "Ice"
+  },
+  {
+    "Id": 12,
+    "RelicId": 12,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "Thunder"
+  },
+  {
+    "Id": 13,
+    "RelicId": 13,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "Arcane"
+  },
+  {
+    "Id": 14,
+    "RelicId": 14,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "Holy"
+  },
+  {
+    "Id": 15,
+    "RelicId": 15,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "Physical"
+  },
+  {
+    "Id": 16,
+    "RelicId": 16,
+    "EffectType": "EliteDmgPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 17,
+    "RelicId": 17,
+    "EffectType": "ArmorIgnorePct",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 18,
+    "RelicId": 18,
+    "EffectType": "HealPct",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 19,
+    "RelicId": 19,
+    "EffectType": "WaveShieldPct",
+    "ParamA": 0.03,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 20,
+    "RelicId": 20,
+    "EffectType": "EquipDropAdd",
+    "ParamA": 0.05,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 21,
+    "RelicId": 21,
+    "EffectType": "RelicDropAdd",
+    "ParamA": 0.02,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 22,
+    "RelicId": 22,
+    "EffectType": "AtkPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 23,
+    "RelicId": 23,
+    "EffectType": "HpPct",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 24,
+    "RelicId": 24,
+    "EffectType": "ArmorAdd",
+    "ParamA": 10,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 25,
+    "RelicId": 25,
+    "EffectType": "KillHealFlat",
+    "ParamA": 6,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 26,
+    "RelicId": 26,
+    "EffectType": "AtkSpeedPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 27,
+    "RelicId": 27,
+    "EffectType": "RangePct",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 28,
+    "RelicId": 28,
+    "EffectType": "CritRateAdd",
+    "ParamA": 0.06,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 29,
+    "RelicId": 29,
+    "EffectType": "SplashAdd",
+    "ParamA": 0.2,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 30,
+    "RelicId": 30,
+    "EffectType": "SlowPowerAdd",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 31,
+    "RelicId": 31,
+    "EffectType": "SlowDurationPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 32,
+    "RelicId": 32,
+    "EffectType": "BossDmgPct",
+    "ParamA": 0.15,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 33,
+    "RelicId": 33,
+    "EffectType": "XpGainPct",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 34,
+    "RelicId": 34,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.15,
+    "ParamB": 0,
+    "Target": "Fire"
+  },
+  {
+    "Id": 35,
+    "RelicId": 35,
+    "EffectType": "EquipDropAdd",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 36,
+    "RelicId": 36,
+    "EffectType": "SkillDmgPct",
+    "ParamA": 0.12,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 37,
+    "RelicId": 37,
+    "EffectType": "OverkillTransferPct",
+    "ParamA": 0.3,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 38,
+    "RelicId": 38,
+    "EffectType": "DamageTakenPct",
+    "ParamA": 0.08,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 39,
+    "RelicId": 39,
+    "EffectType": "LowHpAtk",
+    "ParamA": 0.3,
+    "ParamB": 0.5,
+    "Target": "All"
+  },
+  {
+    "Id": 40,
+    "RelicId": 40,
+    "EffectType": "KillStackAtk",
+    "ParamA": 0.015,
+    "ParamB": 30,
+    "Target": "All"
+  },
+  {
+    "Id": 41,
+    "RelicId": 41,
+    "EffectType": "WaveStackAtk",
+    "ParamA": 0.02,
+    "ParamB": 20,
+    "Target": "All"
+  },
+  {
+    "Id": 42,
+    "RelicId": 42,
+    "EffectType": "AtkPct",
+    "ParamA": 0.3,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 43,
+    "RelicId": 42,
+    "EffectType": "HpPct",
+    "ParamA": -0.25,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 44,
+    "RelicId": 43,
+    "EffectType": "RerollAdd",
+    "ParamA": 1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 45,
+    "RelicId": 44,
+    "EffectType": "RecruitChoiceAdd",
+    "ParamA": 1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 46,
+    "RelicId": 45,
+    "EffectType": "SlowPowerAdd",
+    "ParamA": 0.12,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 47,
+    "RelicId": 45,
+    "EffectType": "SlowDurationPct",
+    "ParamA": 0.3,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 48,
+    "RelicId": 46,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "Arcane"
+  },
+  {
+    "Id": 49,
+    "RelicId": 47,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "Thunder"
+  },
+  {
+    "Id": 50,
+    "RelicId": 48,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "Fire"
+  },
+  {
+    "Id": 51,
+    "RelicId": 49,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "Holy"
+  },
+  {
+    "Id": 52,
+    "RelicId": 50,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "Ice"
+  },
+  {
+    "Id": 53,
+    "RelicId": 51,
+    "EffectType": "ArmorIgnorePct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 54,
+    "RelicId": 52,
+    "EffectType": "BossDmgPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 55,
+    "RelicId": 53,
+    "EffectType": "RelicDropAdd",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 56,
+    "RelicId": 53,
+    "EffectType": "EquipDropAdd",
+    "ParamA": 0.15,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 57,
+    "RelicId": 53,
+    "EffectType": "DamageTakenPct",
+    "ParamA": -0.08,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 58,
+    "RelicId": 54,
+    "EffectType": "ReviveOnce",
+    "ParamA": 0.5,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 59,
+    "RelicId": 55,
+    "EffectType": "CoreMaxAdd",
+    "ParamA": 3,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 60,
+    "RelicId": 55,
+    "EffectType": "LeakIgnoreCount",
+    "ParamA": 2,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 61,
+    "RelicId": 56,
+    "EffectType": "SkillDmgPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 62,
+    "RelicId": 56,
+    "EffectType": "CritDmgAdd",
+    "ParamA": 0.3,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 63,
+    "RelicId": 57,
+    "EffectType": "HpPct",
+    "ParamA": 0.2,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 64,
+    "RelicId": 57,
+    "EffectType": "DamageTakenPct",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 65,
+    "RelicId": 58,
+    "EffectType": "LowHpAtk",
+    "ParamA": 0.5,
+    "ParamB": 0.4,
+    "Target": "All"
+  },
+  {
+    "Id": 66,
+    "RelicId": 59,
+    "EffectType": "KillStackAtk",
+    "ParamA": 0.02,
+    "ParamB": 40,
+    "Target": "All"
+  },
+  {
+    "Id": 67,
+    "RelicId": 60,
+    "EffectType": "AtkPct",
+    "ParamA": 0.45,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 68,
+    "RelicId": 60,
+    "EffectType": "HpPct",
+    "ParamA": -0.35,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 69,
+    "RelicId": 61,
+    "EffectType": "RerollAdd",
+    "ParamA": 2,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 70,
+    "RelicId": 62,
+    "EffectType": "ElementDmgPct",
+    "ParamA": 0.3,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 71,
+    "RelicId": 62,
+    "EffectType": "SkillDmgPct",
+    "ParamA": 0.2,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 72,
+    "RelicId": 63,
+    "EffectType": "WaveShieldPct",
+    "ParamA": 0.15,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 73,
+    "RelicId": 63,
+    "EffectType": "WaveHealPct",
+    "ParamA": 0.1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 74,
+    "RelicId": 64,
+    "EffectType": "RerollAdd",
+    "ParamA": 1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 75,
+    "RelicId": 64,
+    "EffectType": "RecruitChoiceAdd",
+    "ParamA": 1,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 76,
+    "RelicId": 64,
+    "EffectType": "RelicDropAdd",
+    "ParamA": 0.05,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 77,
+    "RelicId": 65,
+    "EffectType": "BossDmgPct",
+    "ParamA": 0.5,
+    "ParamB": 0,
+    "Target": "All"
+  },
+  {
+    "Id": 78,
+    "RelicId": 65,
+    "EffectType": "EliteDmgPct",
+    "ParamA": 0.25,
+    "ParamB": 0,
+    "Target": "All"
+  }
+]

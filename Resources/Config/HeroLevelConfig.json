@@ -1,0 +1,137 @@
+[
+  {
+    "Id": 1,
+    "XpToNext": 80,
+    "AtkMult": 1,
+    "HpMult": 1,
+    "RangeMult": 1,
+    "PickCount": 0,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 2,
+    "XpToNext": 204,
+    "AtkMult": 1.08,
+    "HpMult": 1.06,
+    "RangeMult": 1.01,
+    "PickCount": 0,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 3,
+    "XpToNext": 353,
+    "AtkMult": 1.1664,
+    "HpMult": 1.1236,
+    "RangeMult": 1.0201,
+    "PickCount": 1,
+    "IsPickLevel": true
+  },
+  {
+    "Id": 4,
+    "XpToNext": 520,
+    "AtkMult": 1.2597,
+    "HpMult": 1.191,
+    "RangeMult": 1.0303,
+    "PickCount": 1,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 5,
+    "XpToNext": 703,
+    "AtkMult": 1.3605,
+    "HpMult": 1.2625,
+    "RangeMult": 1.0406,
+    "PickCount": 1,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 6,
+    "XpToNext": 899,
+    "AtkMult": 1.4693,
+    "HpMult": 1.3382,
+    "RangeMult": 1.051,
+    "PickCount": 2,
+    "IsPickLevel": true
+  },
+  {
+    "Id": 7,
+    "XpToNext": 1107,
+    "AtkMult": 1.5869,
+    "HpMult": 1.4185,
+    "RangeMult": 1.0615,
+    "PickCount": 2,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 8,
+    "XpToNext": 1325,
+    "AtkMult": 1.7138,
+    "HpMult": 1.5036,
+    "RangeMult": 1.0721,
+    "PickCount": 2,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 9,
+    "XpToNext": 1554,
+    "AtkMult": 1.8509,
+    "HpMult": 1.5938,
+    "RangeMult": 1.0829,
+    "PickCount": 3,
+    "IsPickLevel": true
+  },
+  {
+    "Id": 10,
+    "XpToNext": 1791,
+    "AtkMult": 1.999,
+    "HpMult": 1.6895,
+    "RangeMult": 1.0937,
+    "PickCount": 3,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 11,
+    "XpToNext": 2037,
+    "AtkMult": 2.1589,
+    "HpMult": 1.7908,
+    "RangeMult": 1.1046,
+    "PickCount": 3,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 12,
+    "XpToNext": 2291,
+    "AtkMult": 2.3316,
+    "HpMult": 1.8983,
+    "RangeMult": 1.1157,
+    "PickCount": 4,
+    "IsPickLevel": true
+  },
+  {
+    "Id": 13,
+    "XpToNext": 2552,
+    "AtkMult": 2.5182,
+    "HpMult": 2.0122,
+    "RangeMult": 1.1268,
+    "PickCount": 4,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 14,
+    "XpToNext": 2821,
+    "AtkMult": 2.7196,
+    "HpMult": 2.1329,
+    "RangeMult": 1.1381,
+    "PickCount": 4,
+    "IsPickLevel": false
+  },
+  {
+    "Id": 15,
+    "XpToNext": 0,
+    "AtkMult": 2.9372,
+    "HpMult": 2.2609,
+    "RangeMult": 1.1495,
+    "PickCount": 5,
+    "IsPickLevel": true
+  }
+]

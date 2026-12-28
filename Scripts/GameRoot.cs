@@ -1,0 +1,403 @@
+using Godot;
+using TinyFramework;
+
+/// <summary>
+/// 全局入口（autoload）。职责三件：
+///   1. 搭离屏渲染管线：按内部渲染倍率出图，再按窗口尺寸原样贴上去；
+///   2. 按顺序拉起框架管理器（字体 → UI → 音频 → 存档 → 设置）；
+///   3. 打开主界面。
+/// </summary>
+public partial class GameRoot : SingletonNode<GameRoot>
+{
+    /// <summary>逻辑分辨率。所有面板坐标按这个尺寸写，改它要连版面一起改。</summary>
+    public const int LogicWidth = 960;
+    public const int LogicHeight = 540;
+
+    /// <summary>
+    /// 内部渲染倍率：1 = 960×540（像素风），2 = 1920×1080（高清，1080p 窗口下 1:1 输出）。
+    /// 版面坐标不变，只是每个坐标能画到 N 倍多的像素上 —— 立绘/图标被缩小的比例也随之减小。
+    /// </summary>
+    private int _renderScale = 2;
+
+    private SubViewport _gameViewport;
+    private CanvasLayer _screenLayer;
+    private TextureRect _screen;
+    private ShaderMaterial _postAaMaterial;
+
+    /// <summary>屏幕空间后期抗锯齿：0 关 / 1 FXAA / 2 SMAA。作用于贴屏那一层。</summary>
+    private int _postAaMode = 0;
+
+    /// <summary>调试用：2D 多重采样（对应 Unity 的 MSAA）。0 关，4 表示 4x。</summary>
+    private int _msaa2D = 0;
+
+    // 调试用：--shot=<png 路径> 启动后截一张整屏图再退出（核对界面用），--shot-frames=N 改等待帧数（默认 45）
+    private string _shotPath = "";
+    private int _shotFrames = 45;
+    private bool _shotTaken;
+
+
+    public override void _EnterTree()
+    {
+        base._EnterTree();   // 设置 Instance,并在运行时自动 Init()
+        if (Engine.IsEditorHint())
+        {
+            return;
+        }
+
+        // 字体先就位：后面所有面板都靠它
+        UIKit.Init();
+
+        // 设置必须先于渲染管线读出来：内部渲染倍率决定离屏画布有多大。
+        // 这两个是纯 C# 单例，没有场景树生命周期，放这么早没有副作用。
+        SaveManager.Instance.Init();
+        SettingManager.Instance.Init();
+
+        // 内部渲染倍率：存档打底，命令行可覆盖（截对比图用）
+        _renderScale = Mathf.Clamp(SettingManager.Data.RenderScale, 1, 2);
+        _postAaMode = Mathf.Clamp(SettingManager.Data.PostAa, 0, 2);
+
+        // 引擎参数 + "--" 之后的用户参数合并成一个数组再扫，--shot / --render 这些放哪边都能读到
+        string[] engineArgs = OS.GetCmdlineArgs();
+        string[] userArgs = OS.GetCmdlineUserArgs();
+        string[] args = new string[engineArgs.Length + userArgs.Length];
+        engineArgs.CopyTo(args, 0);
+        userArgs.CopyTo(args, engineArgs.Length);
+        for (int i = 0; i < args.Length; i++)
+        {
+            if (args[i].StartsWith("--render="))
+            {
+                int parsed;
+                if (int.TryParse(args[i].Substring(9), out parsed) && parsed >= 1 && parsed <= 4)
+                {
+                    _renderScale = parsed;
+                }
+            }
+            // 截对比图用：临时关掉解析抗锯齿（不改存档）
+            if (args[i] == "--no-aa")
+            {
+                SettingManager.Data.AntiAlias = false;
+                _postAaMode = 0;
+            }
+            // 一次只验一档：--aa=off|analytic|fxaa|smaa|msaa（只有 msaa 是管线层，其余都是叠加）
+            if (args[i] == "--aa=off")
+            {
+                SettingManager.Data.AntiAlias = false;
+                _postAaMode = 0;
+            }
+            if (args[i] == "--aa=analytic")
+            {
+                SettingManager.Data.AntiAlias = true;
+                _postAaMode = 0;
+            }
+            if (args[i] == "--aa=fxaa")
+            {
+                SettingManager.Data.AntiAlias = true;
+                _postAaMode = 1;
+            }
+            if (args[i] == "--aa=smaa")
+            {
+                SettingManager.Data.AntiAlias = true;
+                _postAaMode = 2;
+            }
+            if (args[i] == "--aa=msaa")
+            {
+                SettingManager.Data.AntiAlias = false;
+                _postAaMode = 0;
+                _msaa2D = 4;
+            }
+
+            // 截屏自检：--shot=<png 路径> 启动后截一张整屏图再退出
+            if (args[i].StartsWith("--shot="))
+            {
+                _shotPath = args[i].Substring(7);
+            }
+            if (args[i].StartsWith("--shot-frames="))
+            {
+                int.TryParse(args[i].Substring(14), out _shotFrames);
+                if (_shotFrames < 1)
+                {
+                    _shotFrames = 1;
+                }
+            }
+        }
+
+        // 先有画布，再把 UI 装进去，否则面板会画在根视口上
+        SetupRenderPipeline();
+
+        // 场景树管理器:进入树时由 SingletonNode 自动 Init,此处只需 Create()
+        UIManager.Create();
+        AdoptUIIntoViewport();
+        AudioManager.Create();
+
+        // 全局 2D 辉光环境：引擎原生多尺度 Glow（Godot 版的 bloom 金字塔）。
+        // 只注册到 viewport，位置无关，但要早于首帧绘制。
+        SetupGlowEnvironment();
+
+        // 入口：开始界面
+        UIManager.ShowPanel<MainMenuPanel>();
+    }
+
+    /// <summary>
+    /// 离屏画布 + 原样贴屏。
+    /// 为什么不让 UI 直接画在根视口：根视口就是窗口分辨率，改内部渲染倍率就得改所有版面坐标。
+    /// 先进一块自己定尺寸的 SubViewport，倍率就是一个数字的事。
+    /// 显示层不做任何放大算法：整数倍就是最近邻（硬像素），画布比窗口大时线性缩小。
+    /// </summary>
+    private void SetupRenderPipeline()
+    {
+        _gameViewport = new SubViewport();
+        _gameViewport.Name = "GameViewport";
+        _gameViewport.RenderTargetUpdateMode = SubViewport.UpdateMode.Always;
+        _gameViewport.HandleInputLocally = true;
+        // HDR 2D：项目设置 rendering/viewport/hdr_2d 只管根视口，游戏画面实际画在这块离屏画布上。
+        // 画布不开 HDR 的话，亮度超过 1.0 的像素在贴图里就被截回 1.0，后面 SetupGlowEnvironment 的 Glow（阈值 1.0）就永远不生效。
+        _gameViewport.UseHdr2D = true;
+        // 对应 Unity 的 MSAA：只对**几何边**多重采样。
+        // 这套 UI 的框、卡、面板全是矩形 Quad + 片元着色器画的边，几何边上本来就没锯齿，
+        // 所以这个开关实测无效（Unity 的 Screen Space - Overlay Canvas 是同一个成因）。
+        _gameViewport.Msaa2D = _msaa2D > 1 ? Viewport.Msaa.Msaa4X : Viewport.Msaa.Disabled;
+        AddChild(_gameViewport);
+
+        _screenLayer = new CanvasLayer();
+        _screenLayer.Name = "ScreenLayer";
+        AddChild(_screenLayer);
+
+        _screen = new TextureRect();
+        _screen.Name = "Screen";
+        _screen.Texture = _gameViewport.GetTexture();
+        _screen.ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize;
+        _screen.StretchMode = TextureRect.StretchModeEnum.Scale;
+        _screen.MouseFilter = Control.MouseFilterEnum.Ignore;
+
+        // 后期 AA 挂在贴屏这一层：整幅画面已经合成完，正好是 Unity 里 post-processing AA 的时机
+        _postAaMaterial = new ShaderMaterial();
+        _postAaMaterial.Shader = ResourceLoader.Load<Shader>("res://Resources/Shaders/post_aa.gdshader");
+        _screen.Material = _postAaMaterial;
+
+        _screenLayer.AddChild(_screen);
+        // 不设全屏锚点：锚点会与 _Process 里的手动尺寸打架（引擎会警告 size 被覆盖），
+        // 直接按根视口尺寸摆，窗口变了在 _Process 里跟。
+        _screen.Position = Vector2.Zero;
+        _screen.Size = GetViewport().GetVisibleRect().Size;
+
+        ApplyRenderScale(_renderScale);
+        ApplyPostAa(_postAaMode);
+    }
+
+    /// <summary>
+    /// 切后期抗锯齿。mode：0 关 / 1 FXAA / 2 SMAA。
+    /// 开了以后贴屏那一层必须用线性过滤 —— FXAA、SMAA 都要做亚像素采样，
+    /// 最近邻会把偏移量吸附回整像素，等于没做。
+    /// </summary>
+    public void ApplyPostAa(int mode)
+    {
+        _postAaMode = Mathf.Clamp(mode, 0, 2);
+        if (_postAaMaterial != null)
+        {
+            _postAaMaterial.SetShaderParameter("mode", _postAaMode);
+        }
+
+        UpdateScreenFilter();
+        TinyLog.Info("Render", "后期抗锯齿：" + (_postAaMode == 1 ? "FXAA" : _postAaMode == 2 ? "SMAA（简化）" : "关"));
+    }
+
+    /// <summary>
+    /// 改内部渲染倍率：离屏画布按倍率放大，画布变换同步放大 —— 所有面板仍然按 960×540 写坐标，
+    /// 一行都不用改。运行时改也安全：ViewportTexture 会跟着视口尺寸自动更新。
+    /// </summary>
+    public void ApplyRenderScale(int scale)
+    {
+        _renderScale = Mathf.Clamp(scale, 1, 2);
+        if (_gameViewport == null)
+        {
+            return;
+        }
+
+        _gameViewport.Size = new Vector2I(LogicWidth * _renderScale, LogicHeight * _renderScale);
+        _gameViewport.CanvasTransform = new Transform2D(_renderScale, 0f, 0f, _renderScale, 0f, 0f);
+        UpdateScreenFilter();
+    }
+
+    /// <summary>画布比窗口大时（4K 屏上选高清）要线性缩小，否则最近邻取样会漏掉像素。</summary>
+    private void UpdateScreenFilter()
+    {
+        if (_screen == null)
+        {
+            return;
+        }
+
+        // 后期 AA 在着色器里自己采样，必须线性；最近邻会让它的亚像素偏移全部白算
+        if (_postAaMode != 0)
+        {
+            _screen.TextureFilter = CanvasItem.TextureFilterEnum.Linear;
+            return;
+        }
+
+        Vector2 window = GetViewport().GetVisibleRect().Size;
+        bool downscale = LogicWidth * _renderScale > window.X + 1f;
+        _screen.TextureFilter = downscale
+            ? CanvasItem.TextureFilterEnum.Linear
+            : CanvasItem.TextureFilterEnum.Nearest;
+    }
+
+    /// <summary>
+    /// 把游戏世界节点（战斗场景）挂进离屏画布并排到 UIManager 之下：世界用逻辑坐标绘制，
+    /// UI 面板永远盖在世界上面。返回传入的节点，方便链式使用。
+    /// </summary>
+    public T AttachWorld<T>(T world) where T : Node
+    {
+        if (_gameViewport == null || world == null)
+        {
+            return null;
+        }
+        _gameViewport.AddChild(world);
+        _gameViewport.MoveChild(world, 0);
+        return world;
+    }
+
+    /// <summary>UIManager 默认挂在 GameRoot 下（即根视口），这里挪进离屏画布。</summary>
+    private void AdoptUIIntoViewport()
+    {
+        UIManager manager = UIManager.Instance;
+        if (manager == null || _gameViewport == null)
+        {
+            return;
+        }
+
+        if (manager.GetParent() == this)
+        {
+            RemoveChild(manager);
+        }
+        _gameViewport.AddChild(manager);
+    }
+
+    public override void _Process(double delta)
+    {
+        UpdateShot();
+        if (_screen == null)
+        {
+            return;
+        }
+
+        // 窗口尺寸变化时把显示层拉满：Control 在 CanvasLayer 下不会自动跟着根视口改
+        Vector2 size = GetViewport().GetVisibleRect().Size;
+        if (_screen.Size != size)
+        {
+            _screen.Position = Vector2.Zero;
+            _screen.Size = size;
+            UpdateScreenFilter();
+        }
+    }
+
+    /// <summary>调试截屏：等若干帧让界面画稳，把根视口整屏存成 PNG 后退出。</summary>
+    private void UpdateShot()
+    {
+        if (_shotPath == "" || _shotTaken)
+        {
+            return;
+        }
+        _shotFrames--;
+        if (_shotFrames > 0)
+        {
+            return;
+        }
+        _shotTaken = true;
+        Image img = GetViewport().GetTexture().GetImage();
+        if (img == null)
+        {
+            TinyLog.Error("Shot", "截屏失败：拿不到视口图像");
+        }
+        else
+        {
+            // HDR 2D 根视口的渲染结果是线性色（RGBAH，还可能有 >1.0 的亮度）。
+            // 屏幕输出时引擎会转回 sRGB，但 GetImage() 拿到的是原始线性值——直接存盘会整体压暗一档
+            // （实测木色 139,72,55 存成了 65,16,9）。所以先降到 8 位再线性→sRGB，才和肉眼所见一致。
+            Image.Format fmt = img.GetFormat();
+            if (fmt != Image.Format.Rgb8 && fmt != Image.Format.Rgba8)
+            {
+                img.Convert(Image.Format.Rgba8);
+            }
+            if (GetViewport().UseHdr2D)
+            {
+                img.LinearToSrgb();
+            }
+
+            string path = _shotPath;
+            if (!path.StartsWith("res://") && !path.StartsWith("user://"))
+            {
+                path = ProjectSettings.GlobalizePath(path);
+            }
+            Error err = img.SavePng(path);
+            TinyLog.Info("Shot", "截图 " + path + " 原始格式 " + fmt + " -> " + err);
+        }
+        GetTree().Quit();
+    }
+
+    /// <summary>
+    /// 输入转发：用 TextureRect 显示子视口时引擎不会自动转发输入，这里手动塞进离屏画布。
+    /// 鼠标要按画布/窗口比例换算坐标；键盘原样转发（选人界面方向键/Enter、战斗里 Esc 才能收到）。
+    /// </summary>
+    public override void _Input(InputEvent @event)
+    {
+        if (_gameViewport == null)
+        {
+            return;
+        }
+
+        InputEventMouse mouse = @event as InputEventMouse;
+        if (mouse != null)
+        {
+            Vector2 size = GetViewport().GetVisibleRect().Size;
+            if (size.X <= 0f || size.Y <= 0f)
+            {
+                return;
+            }
+
+            Vector2 scale = new Vector2(LogicWidth * _renderScale / size.X, LogicHeight * _renderScale / size.Y);
+
+            InputEventMouse copy = (InputEventMouse)mouse.Duplicate();
+            copy.Position = mouse.Position * scale;
+            copy.GlobalPosition = copy.Position;
+
+            _gameViewport.PushInput(copy);
+            GetViewport().SetInputAsHandled();
+            return;
+        }
+
+        InputEventKey key = @event as InputEventKey;
+        if (key != null)
+        {
+            _gameViewport.PushInput((InputEvent)key.Duplicate());
+            GetViewport().SetInputAsHandled();
+        }
+    }
+
+    /// <summary>
+    /// 全局 2D 辉光（引擎原生 Glow，等价于 bloom 金字塔）。
+    /// 只在 HDR 阈值 1.0 以上的像素上生效：常规 UI 与立绘都 &lt;= 1，不会发光，
+    /// 留给以后战斗特效抬亮度用。强度 0.70、只开前 4 级——5~7 级是全屏级，
+    /// 开了整幅画面会发灰。要关掉就注释掉 _EnterTree 里的调用。
+    /// </summary>
+    void SetupGlowEnvironment()
+    {
+        Godot.Environment env = new Godot.Environment();
+        env.BackgroundMode = Godot.Environment.BGMode.Canvas;
+        env.BackgroundCanvasMaxLayer = 10;
+        env.GlowEnabled = true;
+        env.GlowHdrThreshold = 1.0f;
+        env.GlowHdrScale = 1.0f;
+        env.GlowIntensity = 0.70f;
+        env.GlowStrength = 1.0f;
+        env.GlowBloom = 0.0f;
+        env.GlowBlendMode = Godot.Environment.GlowBlendModeEnum.Screen;
+        for (int i = 0; i < 7; i++)
+        {
+            env.SetGlowLevel(i, i < 4 ? 1.0f : 0.0f);
+        }
+
+        WorldEnvironment we = new WorldEnvironment();
+        we.Name = "FxGlowEnvironment";
+        we.Environment = env;
+        AddChild(we);
+    }
+}
