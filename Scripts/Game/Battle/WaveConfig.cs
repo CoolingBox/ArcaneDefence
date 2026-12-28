@@ -65,19 +65,21 @@ public static class WaveTable
         _waves.Add(w);
     }
 
-    /// <summary>内置默认 10 波（与 Resources/Config/ArcaneWaveConfig.json 一致）：第 5 波重甲骑士、第 9 波恶魔兔、第 10 波 Boss；新怪从第 1 波起逐步登场。</summary>
+    /// <summary>内置默认 10 波（与 Resources/Config/ArcaneWaveConfig.json 一致）：第 5 波重甲骑士、第 9 波恶魔兔、第 10 波 Boss；新怪从第 1 波起逐步登场。
+    /// 2026-12-29 波次表 v8「每波更多怪」：每波怪数 5/6/7/8/11/12/13/14/16/15（合计 107，原 62）；出怪间隔 1.2 → 0.56 秒；
+    /// 加量只加地面怪（飞行怪 G 保持每波 0/0/0/1/1/1/0/2/2/1 不变），前 4 波单人期只 +2 只、第 5 波起才翻倍；基准血量较 v7 ×0.92。</summary>
     private static void UseDefaults()
     {
         _waves.Clear();
-        AddDefault(1, "SSA", 1.4f, 36f, 52f);
-        AddDefault(2, "SSAR", 1.3f, 46f, 55f);
-        AddDefault(3, "SAMRP", 1.15f, 58f, 58f);
-        AddDefault(4, "GSSMOA", 1.0f, 72f, 60f);
-        AddDefault(5, "GSKOSH", 0.88f, 100f, 62f);
-        AddDefault(6, "ZSGYSSA", 0.82f, 126f, 64f);
-        AddDefault(7, "SKDSKSS", 0.78f, 152f, 66f);
-        AddDefault(8, "GSYDGSS", 0.73f, 180f, 68f);
-        AddDefault(9, "GSJKSSGSA", 0.68f, 212f, 70f);
-        AddDefault(10, "SGZSBOSS", 0.62f, 250f, 72f);
+        AddDefault(1, "SSSSA", 1.2f, 33f, 52f);
+        AddDefault(2, "SSSAAR", 1.1f, 42f, 55f);
+        AddDefault(3, "SSAMMRP", 1.0f, 53f, 58f);
+        AddDefault(4, "GSSSMMOA", 0.9f, 66f, 60f);
+        AddDefault(5, "GSSSSSKKOOH", 0.8f, 92f, 62f);
+        AddDefault(6, "ZSGYSSSSAAYZ", 0.74f, 116f, 64f);
+        AddDefault(7, "SSSSSSSKKKKDD", 0.7f, 140f, 66f);
+        AddDefault(8, "GGSSYDSSSSSSYD", 0.66f, 166f, 68f);
+        AddDefault(9, "GGSSSSSSSSKKKAAJ", 0.6f, 195f, 70f);
+        AddDefault(10, "SGZSSBOSSZOSAOS", 0.56f, 230f, 72f);
     }
 }
